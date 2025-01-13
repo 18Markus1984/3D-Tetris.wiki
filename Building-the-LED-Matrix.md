@@ -4,7 +4,7 @@ To construct the 3x3x12 LED matrix, you will need the following materials:
 - Soldering station with fine tips.  
 - Solder wire (preferably lead-free).  
 - Insulated wires and welding rods for connections.  
-- 3D-printed alignment guides and holders.  
+- 3D-printed alignment guides and 8mm Steel rods.  
 
 ---
 
