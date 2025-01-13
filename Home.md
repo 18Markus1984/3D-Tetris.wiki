@@ -45,7 +45,7 @@ Key features include:
 ### Prerequisites  
 
 #### Construction
-- [LED Matrix]() 
+- [LED Matrix](https://github.com/18Markus1984/3D-Tetris/wiki/Building-the-LED-Matrix) 
 - [3D printed case]()
 - [Wiring]()
 
