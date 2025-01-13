@@ -1,30 +1,66 @@
-### Materials Required
-- 3D-printed case components (STL files provided).  
-- Brass inserts with M3 threads.  
-- M3 screws.  
-- Plexiglas sheet for the cover.  
-- Optional counterweight for stability.  
-
-### Step-by-Step Guide  
-
-#### 1. Printing and Preparing Components  
-- Print all case parts using PLA or similar material.  
-- Verify the dimensional accuracy of the components to ensure a proper fit.  
-
-#### 2. Installing the Matrix  
-- Attach the LED matrix to its holder using M3 screws and brass inserts.  
-- Secure the matrix holder inside the main body of the case.  
-
-#### 3. Mounting the ESPduino  
-- Mount the ESPduino onto its bracket and attach it to the case.  
-- Connect all required wires (power, ground, and data).  
-
-#### 4. Adding Final Touches  
-- Install the toggle switch and USB-C port in their designated openings.  
-- Attach the Plexiglas cover using M3 screws.  
-- Optionally, add a counterweight to the bottom of the case for extra stability.  
+### Materials Required  
+- 3D-printed components (CAD files provided in NX12 format).  
+- Brass inserts with M3 threads (16 in total).  
+- M3 screws for assembly.  
+- Plexiglas sheet for the outer cover.  
+- Self-tapping screws for the USB-C port.  
+- Heat-resistant washers (optional, for protecting screw points).  
+- Counterweight (optional, for added stability).  
 
 ---
+
+### Design Overview  
+The case was designed in NX12 to be compact and easy to 3D print, with minimal contact on the print bed. It includes:  
+1. **Matrix Holder**: Positioned to support the LED matrix during soldering and assembly. Pre-aligned holes ensure proper orientation of the matrix wires.  
+2. **Main Body**: Contains slots for the ESPduino mount, USB-C port, and toggle switch.  
+3. **Plexiglas Cover**: Attaches securely to the base with M3 screws.  
+4. **Counterweight Mount**: Located at the bottom of the case to prevent tipping.  
+
+---
+
+### Assembly Process  
+
+#### 1. Preparing the Case  
+- Print the case components using PLA or a similar material. Ensure all dimensions are accurate for proper alignment.  
+- Insert brass M3-threaded inserts into the designated holes using a soldering iron.  
+  - **12 inserts** are used for securing internal components (e.g., ESPduino mount, Plexiglas cover).  
+  - **4 additional inserts** at the bottom allow for attaching a counterweight.  
+
+#### 2. Attaching the Matrix  
+- Secure the LED matrix to its holder using M3 screws. Ensure the wires are aligned through the designated holes in the holder for clean routing.  
+
+#### 3. Mounting the ESPduino  
+- Attach the ESPduino to its 3D-printed mount and fasten it inside the case.  
+- Align the ESPduino’s USB and GPIO ports with the case openings for easy access.  
+
+#### 4. Installing the USB-C Port  
+- Mount the USB-C port into its designated slot using self-tapping screws.  
+- Place heat-resistant washers on the screws to prevent damage to the case.  
+
+#### 5. Adding the Toggle Switch  
+- Secure the toggle switch in its allocated opening.  
+- Connect the switch to the power lines using terminal connectors or soldering.  
+
+#### 6. Finalizing the Case  
+- Attach the Plexiglas cover to the main body using M3 screws.  
+- Optionally, screw a counterweight into the bottom mounts to enhance stability.  
+
+---
+
+### Assembly Order Notes  
+1. Insert brass inserts before assembling any components.  
+2. Mount the matrix first, followed by the ESPduino.  
+3. Install the USB-C port and toggle switch after mounting the main components.  
+4. Ensure all wires are routed neatly to avoid interference with the case or other parts.  
+
+---
+
+### Additional Tips  
+- Use thread-locking adhesive on screws to prevent loosening during operation.  
+- Test the electrical connections before sealing the case with the Plexiglas cover.  
+- For improved aesthetics, sand and paint the 3D-printed parts before assembly.  
+
+This guide provides all necessary steps to construct a sturdy and functional case for the 3D Tetris project. Let me know if you'd like further refinements or additional visuals!
 
 ### Troubleshooting Tips  
 - **Case fit**: Ensure all 3D-printed components align properly; reprint if necessary.  
