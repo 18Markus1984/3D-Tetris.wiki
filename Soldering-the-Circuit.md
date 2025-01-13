@@ -1,15 +1,27 @@
+### Materials Required
+- ESPduino (ESP32-based).  
+- Toggle switch.  
+- USB-C power supply.  
+- Heat shrink tubing for securing connections.  
+- Insulated wires for connections.  #
+
 ![wiring_diagram](https://github.com/user-attachments/assets/5437ad95-5c19-4421-8fae-848cdf8f6ef2)
 
-1. **Connecting the ESPduino**:
-   - Use Digital Pin 16 of the ESPduino for controlling the matrix.
-   - Solder a 5V and GND line from the USB-C power source to the matrix and the ESPduino.
+### Step-by-Step Guide  
 
-2. **Power Supply and Switch**:
-   - Install a toggle switch between the power source and the circuit for easy on/off control.
-   - Ensure the connections are insulated to prevent short circuits.
+#### 1. Connecting the ESPduino  
+- Solder the **Digital Pin 16** of the ESPduino to the data input of the LED matrix.  
+- Connect the **5V** and **GND** lines from the matrix to the ESPduino.  
 
-3. **Testing the Circuit**:
-   - Power up the system and verify the operation of the matrix by running a test animation using the FastLED library.
-   - Adjust connections if any LEDs fail to respond.
+#### 2. Adding a Power Switch  
+- Install a toggle switch between the power source and the circuit.  
+- Use heat shrink tubing to insulate all connections.  
 
+#### 3. Testing the Circuit  
+- Upload a simple animation program to the ESPduino.  
+- Verify that the entire matrix responds as expected.  
+- Check for loose or misaligned connections and fix them if necessary.  
 
+---
+### Troubleshooting Tips
+- Signal continuity: Verify that the DIN pin connection is connected to the correct pin and doesn't have a loose contact
