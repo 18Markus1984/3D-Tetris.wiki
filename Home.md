@@ -47,7 +47,7 @@ Key features include:
 #### Construction
 - [LED Matrix](https://github.com/18Markus1984/3D-Tetris/wiki/Building-the-LED-Matrix) 
 - [3D printed case](https://github.com/18Markus1984/3D-Tetris/wiki/Building-the-3D-Printed-Case)
-- [Wiring]()
+- [Wiring](https://github.com/18Markus1984/3D-Tetris/wiki/Wiring)
 
 #### Software  
 - **Arduino IDE**: Download and install the [Arduino IDE](https://www.arduino.cc/en/software).  
