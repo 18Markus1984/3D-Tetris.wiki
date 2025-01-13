@@ -1,5 +1,3 @@
-## 3. Assembling the Case  
-
 ### Materials Required
 - 3D-printed case components (STL files provided).  
 - Brass inserts with M3 threads.  
