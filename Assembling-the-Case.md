@@ -59,8 +59,3 @@ The case was designed in NX12 to be compact and easy to 3D print, with minimal c
 - Use thread-locking adhesive on screws to prevent loosening during operation.  
 - Test the electrical connections before sealing the case with the Plexiglas cover.  
 - For improved aesthetics, sand and paint the 3D-printed parts before assembly.  
-
-This guide provides all necessary steps to construct a sturdy and functional case for the 3D Tetris project. Let me know if you'd like further refinements or additional visuals!
-
-### Troubleshooting Tips  
-- **Case fit**: Ensure all 3D-printed components align properly; reprint if necessary.  
