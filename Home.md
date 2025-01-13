@@ -44,7 +44,7 @@ Key features include:
 
 ### Prerequisites  
 
-####Construction
+#### Construction
 - [LED Matrix]() 
 - [3D printed case]()
 - [Wiring]()
