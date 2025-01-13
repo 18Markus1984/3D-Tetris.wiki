@@ -44,6 +44,11 @@ Key features include:
 
 ### Prerequisites  
 
+####Construction
+- [LED Matrix]() 
+- [3D printed case]()
+- [Wiring]()
+
 #### Software  
 - **Arduino IDE**: Download and install the [Arduino IDE](https://www.arduino.cc/en/software).  
 - **ESP32 Board Manager**: Add the ESP32 board manager by following [this guide](https://docs.espressif.com/projects/arduino-esp32/en/latest/getting_started.html).  
@@ -55,7 +60,7 @@ Key features include:
   - **ESPForm Library**:  
     - Download the library from the [ESPForm GitHub repository](https://github.com/mobizt/ESPForm).  
     - Extract the downloaded ZIP file.  
-    - Copy the extracted folder into the `libraries` directory of your Arduino IDE sketchbook folder.  
+    - Copy the extracted folder into the `libraries` directory of your Arduino IDE sketchbook folder. 
 
 ### Installation  
 
