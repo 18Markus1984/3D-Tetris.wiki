@@ -24,4 +24,4 @@
 
 ---
 ### Troubleshooting Tips
-- Signal continuity: Verify that the DIN pin connection is connected to the correct pin and doesn't have a loose contact
+- Signal continuity: Verify that the cabel for the Digital Pin 16 is connected to the correct pin and doesn't have a loose contact
