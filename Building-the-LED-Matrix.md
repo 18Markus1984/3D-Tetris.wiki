@@ -15,17 +15,23 @@ To construct the 3x3x12 LED matrix, you will need the following materials:
    - Use a custom-built tester, connecting each LED to an Arduino and running a test program.  
    - Verify that the LEDs light up and change colors correctly.  
 
+![GitHub(1)](https://github.com/user-attachments/assets/e49d8078-7da9-4bb6-8625-1d0570cd1555)
+
 2. **Preparing the Matrix Frame**  
    - Print the alignment guides using the provided 3D models.  
    - These guides ensure that all LEDs are positioned accurately for soldering.  
    - Insert each LED into the guide, aligning the pins consistently.
+
+![GitHub(1)](https://github.com/user-attachments/assets/0ad13c5a-561a-49d8-a7e0-99e60a45e3de)
 
 3. **Soldering the LEDs**  
    - Begin by soldering the power connections:  
      - Pin 2 (5V) of each LED should connect to a common power bus.  
      - Pin 3 (GND) connects to a ground bus.  
    - Use welding rods cut to size for the power and ground rails.  
-     - Straighten the rods using a drill and vice to ensure clean alignment.  
+     - Straighten the rods using a drill and vice to ensure clean alignment. 
+
+![GitHub(2)](https://github.com/user-attachments/assets/efc0a8ec-5cf6-4eba-a693-d115f2138d98)
 
 4. **Connecting Signal Lines**  
    - Solder the **DIN** (digital input) of each LED to the **DOUT** (digital output) of the previous LED in the chain.  
@@ -41,6 +47,8 @@ To construct the 3x3x12 LED matrix, you will need the following materials:
    - Once all 12 layers are complete, attach the matrix to its 3D-printed base.  
    - Solder the final connections for power, ground, and data lines to the ESPduino.  
    - Secure all connections with heat shrink tubing or electrical tape for durability.  
+
+![GitHub(2)](https://github.com/user-attachments/assets/849568e5-ceb2-4e3f-a6c7-75532bddcc2f)
 
 ---
 
