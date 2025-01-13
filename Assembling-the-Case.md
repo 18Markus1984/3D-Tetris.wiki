@@ -18,7 +18,7 @@ The case was designed in NX12 to be compact and easy to 3D print, with minimal c
 
 ---
 
-### Assembly Process  
+### Step-by-Step Assembly Guide  
 
 #### 1. Preparing the Case  
 - Print the case components using PLA or a similar material. Ensure all dimensions are accurate for proper alignment.  
