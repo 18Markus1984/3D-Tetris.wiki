@@ -46,7 +46,7 @@ Key features include:
 
 #### Construction
 - [LED Matrix](https://github.com/18Markus1984/3D-Tetris/wiki/Building-the-LED-Matrix) 
-- [3D printed case]()
+- [3D printed case](https://github.com/18Markus1984/3D-Tetris/wiki/Building-the-3D-Printed-Case)
 - [Wiring]()
 
 #### Software  
