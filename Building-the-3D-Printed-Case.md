@@ -1,21 +1,32 @@
-### Assembling the Case
+## 3. Assembling the Case  
 
-1. **Printing the Case Components**:
-   - Use the provided 3D CAD files to print the components using PLA or a similar material.
-   - Ensure high dimensional accuracy, as the components are designed to fit precisely.
+### Materials Required
+- 3D-printed case components (STL files provided).  
+- Brass inserts with M3 threads.  
+- M3 screws.  
+- Plexiglas sheet for the cover.  
+- Optional counterweight for stability.  
 
-2. **Mounting the Matrix**:
-   - Attach the LED matrix to its holder and secure it inside the case using M3 screws and pre-installed brass inserts.
+### Step-by-Step Guide  
 
-3. **Installing the ESPduino**:
-   - Mount the ESPduino onto its designated bracket and attach it to the case.
-   - Secure the USB-C port and toggle switch in their respective openings, ensuring proper alignment.
+#### a. Printing and Preparing Components  
+1. Print all case parts using PLA or similar material.  
+2. Verify the dimensional accuracy of the components to ensure a proper fit.  
 
-4. **Sealing the Case**:
-   - Close the case using the provided Plexiglas cover and secure it with M3 screws.
-   - Optionally, attach a counterweight to the bottom of the case for additional stability.
+#### b. Installing the Matrix  
+1. Attach the LED matrix to its holder using M3 screws and brass inserts.  
+2. Secure the matrix holder inside the main body of the case.  
 
-5. **Final Touches**:
-   - Verify that all openings align correctly with the installed components.
-   - Test the fully assembled system to ensure it operates as expected.
+#### c. Mounting the ESPduino  
+1. Mount the ESPduino onto its bracket and attach it to the case.  
+2. Connect all required wires (power, ground, and data).  
 
+#### d. Adding Final Touches  
+1. Install the toggle switch and USB-C port in their designated openings.  
+2. Attach the Plexiglas cover using M3 screws.  
+3. Optionally, add a counterweight to the bottom of the case for extra stability.  
+
+---
+
+### Troubleshooting Tips  
+- **Case fit**: Ensure all 3D-printed components align properly; reprint if necessary.  
