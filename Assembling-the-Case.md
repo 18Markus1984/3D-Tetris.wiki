@@ -46,7 +46,7 @@ The case was designed in NX12 to be compact and easy to 3D print, with minimal c
 - Use some clamps and the holder to secure the cover while gluing.    
 ![grafik](https://github.com/user-attachments/assets/9a0be208-b977-4ee0-bda1-2ae3598959de)
 
-#### 6. Finalizing the Case  
+#### 7. Finalizing the Case  
 - Attach the Plexiglas cover to the main body using M3 screws.  
 - Optionally, screw a counterweight into the bottom mounts to enhance stability.  
 
