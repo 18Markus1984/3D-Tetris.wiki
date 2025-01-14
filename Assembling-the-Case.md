@@ -42,7 +42,7 @@ The case was designed in NX12 to be compact and easy to 3D print, with minimal c
 - Connect the switch to the power lines using terminal connectors or soldering.
 
 #### 6. Making the Plexiglas cover
-- Adjust the values on the box making side [MakerCase](https://de.makercase.com/#/basicbox). You can see the values in the picture. Modify the thickness for the kind of plexiglas you are using.
+- Adjust the values on the box making side [MakerCase](https://de.makercase.com/#/basicbox). You can see the values in the picture. Modify the thickness for the kind of plexiglas you are using. Or use the manufacturing files we provided for 4mm thick plexiglas.
 - Use some clamps and the holder to secure the cover while gluing.    
 ![grafik](https://github.com/user-attachments/assets/9a0be208-b977-4ee0-bda1-2ae3598959de)
 
