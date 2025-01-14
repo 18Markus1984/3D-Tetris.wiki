@@ -3,8 +3,10 @@
 - Toggle switch.  
 - USB-C power supply.  
 - Heat shrink tubing for securing connections.  
-- Insulated wires for connections.  #
+- Insulated wires for connections. 
 
+
+### Wiring Diagram
 ![wiring_diagram](https://github.com/user-attachments/assets/5437ad95-5c19-4421-8fae-848cdf8f6ef2)
 
 ### Step-by-Step Guide  
