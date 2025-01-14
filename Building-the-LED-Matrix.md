@@ -55,7 +55,8 @@ To construct the 3x3x12 LED matrix, you will need the following materials:
 ### Troubleshooting Tips
 - **Non-functioning LEDs**: Double-check connections and test individual LEDs if needed.  
 - **Signal issues**: Ensure proper alignment and avoid crossing wires. Use a multimeter to test continuity.  
-- **Structural integrity**: Reinforce the matrix with additional supports if necessary to prevent wobbling.  
+- **Structural integrity**: Reinforce the matrix with additional supports if necessary to prevent wobbling.
+- **Straighten the rods**: Make sure that the rods are properly straightened, so that your Matrix doesn't get a curved shape.
 
 ---
 
