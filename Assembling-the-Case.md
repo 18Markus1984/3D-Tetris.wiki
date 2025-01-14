@@ -39,7 +39,12 @@ The case was designed in NX12 to be compact and easy to 3D print, with minimal c
 
 #### 5. Adding the Toggle Switch  
 - Secure the toggle switch in its allocated opening.  
-- Connect the switch to the power lines using terminal connectors or soldering.  
+- Connect the switch to the power lines using terminal connectors or soldering.
+
+#### 6. Making the Plexiglas cover
+- Adjust the values you see in the picture and modify the thickness for the kind of plexiglas you are using.
+- Use some clamps and the holder to secure the cover while gluing.    
+![grafik](https://github.com/user-attachments/assets/9a0be208-b977-4ee0-bda1-2ae3598959de)
 
 #### 6. Finalizing the Case  
 - Attach the Plexiglas cover to the main body using M3 screws.  
