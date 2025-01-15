@@ -1,8 +1,8 @@
 Welcome to the 3D Tetris project! This repository documents the creation of a 3x3x12 LED matrix that enables users to play a fully functional 3D Tetris game. The project leverages an ESP32-based development board (ESPduino) with integrated web server functionality for remote control.
 
-![GitHub](https://github.com/user-attachments/assets/cd1d3d98-c361-472c-a20d-61c42ac1b7c1)
+![ezgif-5-7bcf15cd9a](https://github.com/user-attachments/assets/9052ec1b-f4a4-4ad8-8edb-f52b20cec556)
 
-![GitHub](https://github.com/user-attachments/assets/19db2200-f5fe-443c-8574-682ca243a8bd)
+![ezgif-5-c6c0e65043](https://github.com/user-attachments/assets/2c82063f-fe04-49d4-be53-fe4f457a395c)
 
 
 ## Project Overview
