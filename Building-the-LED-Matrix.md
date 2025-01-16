@@ -30,13 +30,16 @@ To construct the 3x3x12 LED matrix, you will need the following materials:
      - Pin 3 (GND) connects to a ground bus.  
    - Use welding rods cut to size for the power and ground rails.  
      - Straighten the rods using a drill and vice to ensure clean alignment. 
+     - Be sure the rods are straight, or your matrix will end up with a bend in it, like you can see in the picture.
 
-![GitHub(2)](https://github.com/user-attachments/assets/efc0a8ec-5cf6-4eba-a693-d115f2138d98)
+![IMG_20241212_002012935_HDR](https://github.com/user-attachments/assets/fcc23022-d6a8-4631-a9c1-0f48d03e76ea)
 
 #### 4. **Connecting Signal Lines**  
    - Solder the **DIN** (digital input) of each LED to the **DOUT** (digital output) of the previous LED in the chain.  
    - Follow the predefined order to ensure signal continuity.  
    - Test connections after completing each layer to catch errors early.  
+
+![GitHub(2)](https://github.com/user-attachments/assets/efc0a8ec-5cf6-4eba-a693-d115f2138d98)
 
 #### 5. **Layer-by-Layer Assembly**  
    - Build the matrix layer by layer, starting from the bottom.  
