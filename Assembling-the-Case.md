@@ -1,11 +1,10 @@
 ### Materials Required  
-- 3D-printed components (CAD files provided in NX12 format).  
-- Brass inserts with M3 threads (16 in total).  
-- M3 screws for assembly.  
-- Plexiglas sheet for the outer cover.  
-- Self-tapping screws for the USB-C port.  
-- Heat-resistant washers (optional, for protecting screw points).  
-- Counterweight (optional, for added stability).  
+- 3D-printed components (CAD files provided in NX12 format)  
+- [Brass inserts with M3 threads](https://de.aliexpress.com/item/1005004629314742.html?algo_pvid=8ee39699-1423-4261-904e-4da7285cd123&algo_exp_id=8ee39699-1423-4261-904e-4da7285cd123-1&pdp_npi=4%40dis%21EUR%214.99%214.99%21%21%215.02%215.02%21%40211b612817370416284807391ea36c%2112000029896431128%21sea%21DE%212686912019%21X&curPageLogUid=ccQduaoCzpAZ&utparam-url=scene%3Asearch%7Cquery_from%3A) (16 in total)  
+- [M3 screws](https://de.aliexpress.com/item/32810872544.html?spm=a2g0o.productlist.main.1.7164SyJ3SyJ3Wx&algo_pvid=8219d488-5688-4af5-b3bd-1bea7f0208a7&algo_exp_id=8219d488-5688-4af5-b3bd-1bea7f0208a7-0&pdp_npi=4%40dis%21EUR%211.24%211.24%21%21%211.25%211.25%21%40210384cc17370416536987013ee473%2112000037536050540%21sea%21DE%212686912019%21X&curPageLogUid=96ZRf31Rjaia&utparam-url=scene%3Asearch%7Cquery_from%3A) for assembly  
+- [Plexiglas sheet](https://www.amazon.de/-/en/dp/B09C3WL92Z?ref=ppx_yo2ov_dt_b_fed_asin_title) for the outer cover  
+- Self-tapping screws for the USB-C port
+- Counterweight (optional, for added stability)  
 
 ---
 
