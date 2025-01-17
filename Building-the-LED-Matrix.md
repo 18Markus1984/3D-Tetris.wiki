@@ -1,9 +1,9 @@
 ### Materials Required
 To construct the 3x3x12 LED matrix, you will need the following materials:  
-- 108 PL9823 RGB LEDs.  
+- 108 [PL9823 RGB LEDs](https://de.aliexpress.com/item/32830742172.html?spm=a2g0n.order_detail.order_detail_item.3.203a6368r8q81k&_gl=1*14qjsmp*_gcl_au*ODY3MDEyOTE1LjE3MzE2NDc4MDU.*_ga*MTg1MjQ5MDcxNi4xNzMxNjQ3ODA0*_ga_VED1YSGNC7*MTczMzg2NDM1MS43LjAuMTczMzg2NDM1MS42MC4wLjA.&gatewayAdapt=glo2deu)  
 - Soldering station with fine tips.  
 - Solder wire (preferably lead-free).  
-- Insulated wires and welding rods for connections.  
+- [Welding rods 0.8mm](https://vector-schweissgeraete.de/schweissgeraete-shop/schweisszubehoer/schweisszusatzwerkstoff/mig-mag-schweissdraht-stahl-sg-3-er70-6-drahtrolle-06-08-1-5kg-15kg/?attribute_pa_groesse=groesse-08&attribute_pa_rollengroesse-gewicht=5-kg&gad_source=1&gbraid=0AAAAADDDERx5imviZDlPEVAjU_BPr2ZuC&gclid=CjwKCAiAnKi8BhB0EiwA58DA4bMBbfk4ovx3sa_KHp5a7PxRicptAyMD4bfwCJcqUiDTBP-RzYJahhoC8vMQAvD_BwE) for connections.  
 - 3D-printed alignment guides and 8mm Steel rods.  
 
 ---
