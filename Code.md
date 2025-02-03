@@ -25,3 +25,35 @@ graph TD;
     GameLoop -->|Game over| GameOver["Game Over"];
     GameOver --> WaitForClient;
 ```
+```mermaid
+classDiagram
+    class Tetromino {
+        +int id
+        +string color
+        +int[][] blocks
+        +Tetromino(int id, string color, int[][] blocks)
+        +rotateX()
+        +rotateY()
+        +rotateZ()
+    }
+
+    class GameBoard {
+        +int width
+        +int height
+        +Tetromino currentPiece
+        +placePiece(Tetromino piece)
+        +checkCollision(Tetromino piece)
+        +clearLines()
+    }
+
+    class Game {
+        +bool isRunning
+        +GameBoard board
+        +startGame()
+        +updateGame()
+        +endGame()
+    }
+
+    Tetromino <|-- GameBoard : "Uses"
+    GameBoard <|-- Game : "Controls"
+```
