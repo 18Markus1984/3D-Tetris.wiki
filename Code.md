@@ -1,27 +1,28 @@
 ```mermaid
-graph TD;
-    Start["ESP32 startet"] --> InitWiFi["WiFi initialisieren"];
-    InitWiFi --> LoadWebPage["Webseite aus html.h laden"];
-    LoadWebPage --> WaitForClient["Auf Client-Anfragen warten"];
+flowchart LR;
+    Start["ESP32 starts"] --> InitWiFi["Initialize WiFi"];
+    InitWiFi --> LoadWebPage["Load webpage from html.h"];
+    LoadWebPage --> WaitForClient["Wait for client requests"];
     
-    WaitForClient -->|Start-Button gedrückt| StartGame["Spiel starten"];
-    StartGame --> GameLoop["Spiel-Loop"];
+    WaitForClient -->|Start button pressed| StartGame["Start game"];
+    StartGame --> GameLoop["Game loop"];
     
-    GameLoop -->|Bewegungseingabe erhalten| UpdatePosition["Position des Steins aktualisieren"];
+    GameLoop -->|Movement input received| UpdatePosition["Update piece position"];
     UpdatePosition --> GameLoop;
     
-    GameLoop -->|Rotationseingabe erhalten| RotatePiece["Stein rotieren"];
+    GameLoop -->|Rotation input received| RotatePiece["Rotate piece"];
     RotatePiece --> GameLoop;
     
-    GameLoop -->|Stein fällt| CheckCollision["Kollision prüfen"];
-    CheckCollision -->|Kollision erkannt| PlacePiece["Stein platzieren"];
-    PlacePiece --> CheckLines["Vollständige Linien prüfen"];
-    CheckLines -->|Linien gefunden| RemoveLines["Linien entfernen"];
-    RemoveLines --> UpdateScore["Punkte aktualisieren"];
-    UpdateScore --> GameLoop;
+    GameLoop -->|Piece falls| CheckCollision["Check collision"];
+    CheckCollision -->|Collision detected| PlacePiece["Place piece"];
     
-    CheckLines -->|Keine Linie| GameLoop;
+    PlacePiece --> CheckLines["Check for complete lines"];
     
-    GameLoop -->|Spiel vorbei| GameOver["Game Over"];
-    GameOver --> WaitForClient;
+    CheckLines -->|Lines found| RemoveLines["Remove lines"] --> UpdateScore["Update score"] --> GameLoop;
+    CheckLines -->|No lines| GameLoop;
+    
+    GameLoop -->|Game over check| Decision{Game Over?};
+    
+    Decision -->|Yes| GameOver["Game Over"] --> WaitForClient;
+    Decision -->|No| GameLoop;
 ```
