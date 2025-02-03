@@ -1,4 +1,4 @@
-mermaid
+```mermaid
 graph TD;
     Start["ESP32 startet"] --> InitWiFi["WiFi initialisieren"];
     InitWiFi --> LoadWebPage["Webseite aus html.h laden"];
@@ -24,3 +24,4 @@ graph TD;
     
     GameLoop -->|Spiel vorbei| GameOver["Game Over"];
     GameOver --> WaitForClient;
+```
