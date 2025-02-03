@@ -1,34 +1,3 @@
-```mermaid
-graph TD;
-    Start["ESP32 starts"] --> InitWiFi["Initialize WiFi"];
-    InitWiFi --> LoadWebPage["Load webpage from html.h"];
-    LoadWebPage --> WaitForClient["Wait for client requests"];
-    
-    WaitForClient -->|Start button pressed| StartGame["Start game"];
-    StartGame --> GameLoop["Game loop"];
-    
-    GameLoop -->|Movement input received| UpdatePosition["Update piece position"];
-    UpdatePosition --> GameLoop;
-    
-    GameLoop -->|Rotation input received| RotatePiece["Rotate piece"];
-    RotatePiece --> GameLoop;
-    
-    GameLoop -->|Piece falls| CheckCollision["Check collision"];
-    CheckCollision -->|Collision detected| PlacePiece["Place piece"];
-    PlacePiece --> CheckLines["Check for complete lines"];
-    CheckLines -->|Lines found| RemoveLines["Remove lines"];
-    RemoveLines --> UpdateScore["Update score"];
-    UpdateScore --> GameLoop;
-    
-    CheckLines -->|No lines| GameLoop;
-    
-    GameLoop -->|Game over| GameOver["Game Over"];
-    GameOver --> WaitForClient;
-```
-
-
----
-
 # **🟢 Flowchart Walkthrough: How the Code Works**
 ### **(ESP32 Tetris Game Logic)**  
 
