@@ -1,4 +1,4 @@
-# ** Flowchart Walkthrough: How the Code Works**
+# **Flowchart Walkthrough: How the Code Works**
 ### **(ESP32 Tetris Game Logic)**  
 
 ```mermaid
@@ -32,7 +32,7 @@ flowchart LR;
 
 ---
 
-##1. ESP32 Initialization
+## 1. **ESP32 Initialization**
 **(Steps: `ESP32 starts` → `Initialize WiFi`)**  
 - When the ESP32 is powered on, it **initializes the WiFi connection**.  
 - The ESP32 can either **connect to an existing network** or **set up an access point (AP mode)**.  
