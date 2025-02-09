@@ -32,7 +32,7 @@ flowchart LR;
 
 ---
 
-## ** 1. ESP32 Initialization**
+##1. ESP32 Initialization
 **(Steps: `ESP32 starts` → `Initialize WiFi`)**  
 - When the ESP32 is powered on, it **initializes the WiFi connection**.  
 - The ESP32 can either **connect to an existing network** or **set up an access point (AP mode)**.  
@@ -49,7 +49,7 @@ server.begin();  // Start web server
 
 ---
 
-## ** 2. Loading the Web Interface**
+##2. Loading the Web Interface
 **(Step: `Load webpage from html.h`)**  
 - The ESP32 **hosts a local web page** stored in `html.h`.  
 - This **web page serves as the UI**, allowing players to interact with the game.  
@@ -75,7 +75,7 @@ static const char *index_html = R"--espform--(
 
 ---
 
-## ** 3. Waiting for Player Input**
+##3. Waiting for Player Input
 **(Step: `Wait for client requests`)**  
 - The ESP32 is now **waiting for the player to interact** with the web interface.  
 - When the **"Start" button is pressed**, the ESP32 receives an HTTP request and starts the game.
@@ -115,7 +115,7 @@ void loop() {
 
 ---
 
-## ** 5. Handling User Inputs**
+##5. Handling User Inputs
 **(Steps: `Movement input received` → `Update piece position`)**  
 - The ESP32 **receives input from the player** (e.g., move left, right, rotate).  
 - The piece position is updated accordingly.  
@@ -139,7 +139,7 @@ server.on("/move", HTTP_GET, [](AsyncWebServerRequest *request) {
 
 ---
 
-## ** 6. Checking Collision and Placing Pieces**
+##6. Checking Collision and Placing Pieces
 **(Steps: `Piece falls` → `Check collision` → `Place piece`)**  
 - The game **checks if the falling piece has hit the ground or another block**.  
 - If a collision is detected, the piece is **placed on the board**, and a new piece is generated.  
@@ -158,7 +158,7 @@ bool checkCollision(Tetromino piece) {
 
 ---
 
-## ** 7. Clearing Lines and Updating Score**
+##7. Clearing Lines and Updating Score
 **(Steps: `Check for complete lines` → `Remove lines` → `Update score`)**  
 - If a **row is completely filled**, it is removed, and the score is increased.  
 - The game **sends the updated score to the webpage**.  
@@ -184,7 +184,7 @@ fetch('/getScore').then(response => response.text()).then(score => {
 
 ---
 
-## ** 8. Game Over Check**
+##8. Game Over Check
 **(Steps: `Game Over?` → `Yes` → `Game Over`)**  
 - If a new piece **cannot be placed at the top**, the game **ends**.  
 - The ESP32 **sends a Game Over message to the webpage**.  
@@ -205,7 +205,7 @@ if (gameOver) {
 
 ---
 
-# **🎮 Summary**
+#Summary
 - **ESP32 initializes WiFi** and **serves the game webpage**.  
 - **Player interacts with the web page**, and **ESP32 handles requests**.  
 - **Game loop runs**, processing **movement, rotation, collisions, and line clearing**.  
