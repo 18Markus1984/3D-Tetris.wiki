@@ -1,6 +1,5 @@
-# **Flowchart Walkthrough: How the Code Works**
-### **(ESP32 Tetris Game Logic)**  
 
+### **ESP32 Tetris Game Logic**  
 ```mermaid
 flowchart LR;
     Start["ESP32 starts"] --> InitWiFi["Initialize WiFi"];
